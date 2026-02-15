@@ -21,7 +21,7 @@ const INITIAL_EVENTS: EventData[] = [
     location: "Cité des Sciences, Tunis",
     date: "2026-03-12",
     time: "09:00 AM",
-    image: "/images/event-congress.jpg",
+    image: "https://images.unsplash.com/photo-1540575467063-178a50c2df87?w=800&h=600&fit=crop", // Engineering/Technology
     featured: true,
     organizer: "Tunisian Engineering Association",
     description: "Join us for the largest engineering conference in North Africa featuring keynote speakers, workshops, and networking opportunities.",
@@ -34,7 +34,7 @@ const INITIAL_EVENTS: EventData[] = [
     location: "The Dot, Tunis",
     date: "2026-03-28",
     time: "08:00 AM",
-    image: "/images/event-startup.jpg",
+    image: "https://images.unsplash.com/photo-1559136555-9303baea8ebd?w=800&h=600&fit=crop", // Startup/Business meeting
     featured: true,
     organizer: "Tunisia Startup Hub",
     description: "A 54-hour event where student entrepreneurs pitch ideas, form teams, and build startups from scratch.",
@@ -47,7 +47,7 @@ const INITIAL_EVENTS: EventData[] = [
     location: "Online",
     date: "2026-04-05",
     time: "02:00 PM",
-    image: "/images/event-ai-workshop.jpg",
+    image: "https://images.unsplash.com/photo-1677442136019-21780ecad995?w=800&h=600&fit=crop", // AI/Data Science
     featured: false,
     organizer: "AI Tunisia Community",
     description: "Learn the fundamentals of artificial intelligence and data science from industry experts in this interactive workshop.",
@@ -60,7 +60,7 @@ const INITIAL_EVENTS: EventData[] = [
     location: "IHEC Carthage",
     date: "2026-04-15",
     time: "10:00 AM",
-    image: "/images/event-club-fair.jpg",
+    image: "https://images.unsplash.com/photo-1511578314322-379afb476865?w=800&h=600&fit=crop", // Networking/Event
     featured: false,
     organizer: "IHEC Student Services",
     description: "Discover and join various student clubs and organizations at IHEC Carthage.",
@@ -97,7 +97,8 @@ export default function Home() {
             date: event.date,
             time: event.time,
             location: event.location,
-            image: event.image,
+            // Use Unsplash fallback if no image provided
+            image: event.image || "https://images.unsplash.com/photo-1505373877841-8d25f7d46678?w=800&h=600&fit=crop",
             featured: event.featured,
             organizer: event.organizer,
             description: event.description,
