@@ -1,16 +1,25 @@
 /** @type {import('next').NextConfig} */
 const nextConfig = {
-  typescript: {
-    ignoreBuildErrors: true,
-  },
+  // Removed ignoreBuildErrors to catch issues during build
+  // typescript: {
+  //   ignoreBuildErrors: true,
+  // },
+  
   images: {
     remotePatterns: [
       {
         protocol: "https",
-        hostname: "**",
+        hostname: "images.unsplash.com",
+      },
+      {
+        protocol: "https",
+        hostname: "plus.unsplash.com",
+      },
+      {
+        protocol: "https",
+        hostname: "www.newmetrics.net",
       },
     ],
-    domains: ['www.newmetrics.net', 'images.unsplash.com', 'plus.unsplash.com'],
   },
 }
 
